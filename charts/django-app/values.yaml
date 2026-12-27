@@ -13,7 +13,7 @@ service:
 config:
   POSTGRES_DB: "devopsdb"
   POSTGRES_USER: "dbadmin"
-  POSTGRES_HOST: "replace-me.invalid"
+  POSTGRES_HOST: "final-project-db.c3wekg24k0o0.eu-north-1.rds.amazonaws.com"
   POSTGRES_PORT: "5432"
   POSTGRES_SSLMODE: "require"
   DJANGO_DEBUG: "False"
