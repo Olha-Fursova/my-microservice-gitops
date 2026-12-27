@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: 330907588999.dkr.ecr.eu-north-1.amazonaws.com/final-project-ecr
-  tag: "2-6ef03c5"
+  tag: "3-2c339f7"
   pullPolicy: IfNotPresent
 
 service:
