@@ -1,8 +1,8 @@
 replicaCount: 2
 
 image:
-  repository: example.invalid/final-project-ecr
-  tag: "1.0"
+  repository: 330907588999.dkr.ecr.eu-north-1.amazonaws.com/final-project-ecr
+  tag: "2-6ef03c5"
   pullPolicy: IfNotPresent
 
 service:
